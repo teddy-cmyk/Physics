@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Physics Learning Platform - Master Physics Concepts</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">⚛️</span>
+                <span>PhysicsHub</span>
+            </div>
+            <div class="nav-menu">
+                <button class="nav-btn active" data-page="dashboard">Dashboard</button>
+                <button class="nav-btn" data-page="lessons">Lessons</button>
+                <button class="nav-btn" data-page="progress">My Progress</button>
+                <button class="nav-btn" data-page="about">About</button>
+            </div>
+            <div class="nav-right">
+                <button id="themeToggle" class="theme-toggle">🌙</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <h3>Navigation</h3>
+            <ul class="sidebar-menu">
+                <li><a href="#" data-page="dashboard" class="sidebar-link active">🏠 Dashboard</a></li>
+                <li><a href="#" data-page="lessons" class="sidebar-link">📚 All Lessons</a></li>
+                <li><a href="#" data-page="progress" class="sidebar-link">📊 My Progress</a></li>
+                <li><a href="#" data-page="about" class="sidebar-link">ℹ️ About Platform</a></li>
+            </ul>
+            <div class="sidebar-stats">
+                <h4>Your Stats</h4>
+                <div class="stat-item">
+                    <span>Lessons Completed:</span>
+                    <strong id="completedCount">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Total Points:</span>
+                    <strong id="totalPoints">0</strong>
+                </div>
+                <div class="stat-item">
+                    <span>Average Score:</span>
+                    <strong id="avgScore">0%</strong>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Main Content Area -->
+        <main class="content-area">
+            <!-- Dashboard Page -->
+            <div id="dashboard" class="page active">
+                <section class="hero-section">
+                    <h1>Welcome to PhysicsHub</h1>
+                    <p>Master physics concepts from Form 1 to Form 4 with interactive lessons, videos, and quizzes.</p>
+                </section>
+
+                <section class="search-section">
+                    <div class="search-container">
+                        <input 
+                            type="text" 
+                            id="searchInput" 
+                            class="search-bar" 
+                            placeholder="Search for physics topics, formulas, or keywords..."
+                            autocomplete="off"
+                        >
+                        <button id="searchBtn" class="search-btn">🔍 Search</button>
+                        <button id="clearSearchBtn" class="clear-search-btn hidden" title="Clear search">✕</button>
+                    </div>
+                    <div id="searchResults" class="search-results hidden"></div>
+                </section>
+
+                <!-- Topic Dashboard View -->
+                <section id="topicDashboard" class="topic-dashboard-section">
+                    <h2>Physics Topics</h2>
+                    <div id="topicsGrid" class="topics-grid"></div>
+                </section>
+
+                <!-- Topic Detail View (Hidden by default) -->
+                <section id="topicDetailView" class="topic-detail-section hidden">
+                    <div class="topic-detail-header">
+                            <button id="backToTopicsBtn" class="back-btn">← Back to Topics</button>
+                            <h2 id="topicDetailTitle"></h2>
+                            <button id="fullLessonBtn" class="btn btn-secondary">Full Lesson</button>
+                        </div>
+
+                        <!-- Lessons list (default) -->
+                        <div id="topicLessons" class="lessons-grid"></div>
+
+                        <!-- Subtopics view (hidden until Full Lesson clicked) -->
+                        <div id="topicSubtopics" class="subtopics-grid hidden"></div>
+
+                        <!-- Selected subtopic detail (notes + video) -->
+                        <div id="subtopicDetail" class="subtopic-detail hidden"></div>
+                </section>
+            </div>
+
+            <!-- Lessons Page -->
+            <div id="lessons" class="page hidden">
+                <h1>All Physics Lessons</h1>
+                <div class="lessons-filter">
+                    <input 
+                        type="text" 
+                        id="lessonsSearchInput" 
+                        class="search-bar" 
+                        placeholder="Filter lessons..."
+                    >
+                </div>
+                <div id="allLessonsList" class="lessons-grid"></div>
+            </div>
+
+            <!-- Lesson Detail Page -->
+            <div id="lessonDetail" class="page hidden">
+                <div class="lesson-header">
+                    <button class="back-btn">← Back</button>
+                    <h1 id="lessonTitle"></h1>
+                    <span id="lessonLevel" class="lesson-level-badge"></span>
+                </div>
+
+                <div class="lesson-content">
+                    <section class="video-section">
+                        <h2>Video Lesson</h2>
+                        <div class="video-controls">
+                            <button id="watchOnYouTubeBtn" class="youtube-btn">🎥 Watch on YouTube</button>
+                        </div>
+                        <div id="videoContainer" class="video-container">
+                            <!-- iframe src is set dynamically by app.js after extracting & validating VIDEO_ID -->
+                        </div>
+                    </section>
+
+                    <section class="notes-section">
+                        <div class="section-header">
+                            <h2>Lesson Notes</h2>
+                            <button id="downloadNotesBtn" class="download-btn">⬇️ Download</button>
+                        </div>
+                        <div id="lessonNotes" class="notes-content"></div>
+                    </section>
+
+                    <section class="formulas-section">
+                        <h2>Key Formulas</h2>
+                        <div id="formulasList" class="formulas-grid"></div>
+                    </section>
+
+                    <section class="examples-section">
+                        <h2>Examples</h2>
+                        <div id="examplesList" class="examples-list"></div>
+                    </section>
+
+                    <section class="quiz-section">
+                        <div class="quiz-header">
+                            <h2>Assessment Quiz</h2>
+                            <span id="quizStatus" class="quiz-status"></span>
+                        </div>
+                        <div id="quizContainer" class="quiz-container">
+                            <!-- Quiz will be loaded here -->
+                        </div>
+                    </section>
+
+                    <div class="lesson-actions">
+                        <button id="markCompleteBtn" class="btn btn-primary">Mark as Complete</button>
+                        <button id="nextLessonBtn" class="btn btn-secondary">Next Lesson →</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Page -->
+            <div id="progress" class="page hidden">
+                <h1>Your Progress</h1>
+                <section class="progress-overview">
+                    <div class="progress-card">
+                        <h3>Completed Lessons</h3>
+                        <p id="progressCompleted" class="stat-large">0</p>
+                    </div>
+                    <div class="progress-card">
+                        <h3>Total Points</h3>
+                        <p id="progressPoints" class="stat-large">0</p>
+                    </div>
+                    <div class="progress-card">
+                        <h3>Average Score</h3>
+                        <p id="progressAverage" class="stat-large">0%</p>
+                    </div>
+                    <div class="progress-card">
+                        <h3>Learning Streak</h3>
+                        <p id="progressStreak" class="stat-large">0 days</p>
+                    </div>
+                </section>
+
+                <section class="progress-chart">
+                    <h2>Lessons by Level</h2>
+                    <div id="progressByLevel" class="level-progress"></div>
+                </section>
+
+                <section class="quiz-scores">
+                    <h2>Quiz Scores History</h2>
+                    <div id="scoresHistory" class="scores-table"></div>
+                </section>
+
+                <section class="certificates">
+                    <h2>Achievements</h2>
+                    <div id="achievementsList" class="achievements-list"></div>
+                </section>
+            </div>
+
+            <!-- About Page -->
+            <div id="about" class="page hidden">
+                <h1>About PhysicsHub</h1>
+                <section class="about-content">
+                    <h2>Welcome to Your Physics Learning Platform</h2>
+                    <p>PhysicsHub is an interactive, comprehensive online learning platform designed to help students master physics concepts from Form 1 through Form 4. Our platform combines video lessons, detailed notes, interactive quizzes, and progress tracking to create an engaging learning experience.</p>
+
+                    <h3>Key Features</h3>
+                    <ul>
+                        <li><strong>Comprehensive Lessons:</strong> 10+ topics covering kinematics, dynamics, waves, optics, electricity, magnetism, thermodynamics, and modern physics</li>
+                        <li><strong>Video Integration:</strong> Embedded YouTube videos for each lesson</li>
+                        <li><strong>Interactive Quizzes:</strong> Multiple-choice, true/false, and short-answer questions with instant feedback</li>
+                        <li><strong>Progress Tracking:</strong> Mark lessons complete and track your scores</li>
+                        <li><strong>Search Functionality:</strong> Find topics by keyword, formula, or concept</li>
+                        <li><strong>Downloadable Notes:</strong> Download lesson notes for offline study</li>
+                        <li><strong>Responsive Design:</strong> Access on any device - desktop, tablet, or mobile</li>
+                    </ul>
+
+                    <h3>How to Use</h3>
+                    <ol>
+                        <li>Browse lessons by level (Form 1-4) or search for specific topics</li>
+                        <li>Click on any lesson to view video content, notes, formulas, and examples</li>
+                        <li>Complete the assessment quiz at the end of each lesson</li>
+                        <li>Mark lessons as complete to track your progress</li>
+                        <li>Check your progress dashboard to see scores and recommendations</li>
+                    </ol>
+
+                    <h3>Technical Details</h3>
+                    <p>PhysicsHub is built with HTML5, CSS3, and JavaScript. All data is stored locally using localStorage and IndexedDB for offline access. No backend server required - everything runs in your browser!</p>
+
+                    <h3>Tips for Success</h3>
+                    <ul>
+                        <li>Watch the video lesson first to get an overview</li>
+                        <li>Read through the notes and formulas carefully</li>
+                        <li>Work through the examples to understand applications</li>
+                        <li>Take the quiz to test your understanding</li>
+                        <li>Download notes for topics you find challenging</li>
+                        <li>Review recommended lessons based on your performance</li>
+                    </ul>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Quiz Modal -->
+    <div id="quizModal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close">✕</button>
+            <h2>Quiz Results</h2>
+            <div id="quizResults" class="quiz-results"></div>
+            <button id="quizRetakeBtn" class="btn btn-primary">Retake Quiz</button>
+            <button id="quizCloseBtn" class="btn btn-secondary">Close</button>
+        </div>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast hidden"></div>
+
+    <script src="js/database.js"></script>
+    <script src="js/lessons-data.js"></script>
+    <script src="js/quiz-data.js"></script>
+    <script src="js/youtube-handler.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

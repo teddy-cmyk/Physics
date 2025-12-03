@@ -1,0 +1,205 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "Introduction to Motion",
+      "level": "Form 1",
+      "category": "Kinematics",
+      "description": "Learn the fundamentals of motion including speed, velocity, and acceleration.",
+      "notes": "### Understanding Motion\n\nMotion is the change of position of a body with respect to time. It is one of the fundamental concepts in physics that helps us understand the world around us.\n\n#### Key Concepts:\n\n**Distance**: The total path covered by an object, regardless of direction. It is a scalar quantity (only has magnitude).\n- Example: If you walk 5 km north, then 3 km south, total distance = 8 km\n\n**Displacement**: The shortest straight-line distance from starting to ending position. It is a vector quantity (has magnitude and direction).\n- Example: If you walk 5 km north, then 3 km south, displacement = 2 km north\n\n**Speed**: Rate of change of distance. It is always positive and tells us how fast an object is moving.\n- Formula: Speed = Distance ÷ Time\n- Unit: m/s or km/h\n\n**Velocity**: Rate of change of displacement. It includes direction and can be positive or negative.\n- Formula: Velocity = Displacement ÷ Time\n- Unit: m/s or km/h with direction\n\n**Acceleration**: Rate of change of velocity. It tells us how quickly an object is speeding up, slowing down, or changing direction.\n- Formula: Acceleration = Change in Velocity ÷ Time\n- Unit: m/s²\n\n#### Practical Examples:\n\n1. A car travels 100 km in 2 hours\n   - Speed = 100 ÷ 2 = 50 km/h\n   - If it travels north, velocity = 50 km/h north\n\n2. A train accelerates from 0 to 20 m/s in 10 seconds\n   - Acceleration = 20 ÷ 10 = 2 m/s²\n   - This means every second, the train's speed increases by 2 m/s",
+      "videoUrl": "https://www.youtube.com/watch?v=xKOKvC_zMnQ",
+      "formulas": [
+        "Speed = Distance / Time",
+        "Velocity = Displacement / Time",
+        "Acceleration = Change in Velocity / Time",
+        "v = u + at",
+        "s = ut + ½at²"
+      ],
+      "examples": [
+        "A car accelerates from rest to 20 m/s in 5 seconds. Find acceleration: a = (20-0)/5 = 4 m/s²",
+        "A runner covers 100m in 10 seconds. Average speed = 100/10 = 10 m/s"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Newton's Laws of Motion",
+      "level": "Form 2",
+      "category": "Dynamics",
+      "description": "Understand the three fundamental laws that govern motion.",
+      "notes": "### Newton's Three Laws of Motion\n\nIsaac Newton formulated three fundamental laws that describe how objects move and interact with forces. These laws are the foundation of classical mechanics.\n\n#### **Newton's First Law of Motion (Law of Inertia)**\n\n*An object at rest remains at rest, and an object in motion remains in motion at the same velocity unless acted upon by an unbalanced (net) external force.*\n\nThis law defines the concept of inertia - the tendency of objects to resist changes in their state of motion.\n\n- Example: A book on a table stays there until someone picks it up (applies a force)\n- Example: A car moving at constant speed continues until the brakes are applied (force changes motion)\n\n#### **Newton's Second Law of Motion (F = ma)**\n\n*The acceleration of an object is directly proportional to the net force applied and inversely proportional to its mass.*\n\nFormula: **Force = Mass × Acceleration** or F = ma\n\nThis law tells us:\n- Greater force → greater acceleration\n- Greater mass → less acceleration for same force\n- Heavier objects need more force to accelerate at the same rate as lighter objects\n\nExample Calculations:\n- A 10 kg object with 50 N force applied: a = F/m = 50/10 = 5 m/s²\n- A 2 kg object with 50 N force applied: a = F/m = 50/2 = 25 m/s² (greater acceleration!)\n\n#### **Newton's Third Law of Motion (Action-Reaction)**\n\n*For every action force, there is an equal and opposite reaction force acting on different objects.*\n\nThese forces:\n- Always come in pairs\n- Act on different objects\n- Are equal in magnitude but opposite in direction\n- Never cancel each other out\n\n- Example: When you push a wall, the wall pushes you back with equal force\n- Example: A rocket pushes gases down, and gases push rocket up\n- Example: You walk by pushing ground backward, ground pushes you forward\n\n#### Real-World Applications:\n\n1. **Transportation**: Cars accelerate because engines apply force to wheels\n2. **Sports**: Athletes apply forces to objects to move them (throwing, kicking)\n3. **Everyday Life**: We use forces constantly - opening doors, walking, lifting objects",
+      "videoUrl": "https://www.youtube.com/watch?v=kKKM8Y-lLZY",
+      "formulas": [
+        "F = ma",
+        "Weight = mg",
+        "Friction = μN",
+        "Momentum = mv",
+        "Impulse = FΔt"
+      ],
+      "examples": [
+        "A 10 kg object experiences a 50 N force. Acceleration = 50/10 = 5 m/s²",
+        "A book resting on a table: Normal force = Weight = mg (equilibrium)"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Work, Energy, and Power",
+      "level": "Form 2",
+      "category": "Energy",
+      "description": "Study how work, energy, and power are related and their applications.",
+      "notes": "### Work, Energy, and Power: The Building Blocks of Motion\n\nWork, energy, and power are interconnected concepts that explain how things move and change. Understanding these concepts is crucial for analyzing physical systems.\n\n#### **Work (W)**\n\nWork is done when a force is applied to an object and the object moves in the direction of the force.\n\n**Formula**: W = F × d × cos(θ)\n- F = force applied\n- d = distance moved\n- θ = angle between force and displacement\n\n**Key Points**:\n- Work is measured in Joules (J)\n- Maximum work occurs when force is in the same direction as motion (θ = 0°)\n- No work is done if there's no displacement (even if you apply force)\n- Example: Pushing a box across the floor does work; holding a box still does no work\n\n**Real Example**:\n- Lifting a 10 kg box vertically 2 meters: W = (10 × 10) × 2 × cos(0°) = 200 J\n- Here, force = weight = mg = 10 × 10 = 100 N\n\n#### **Energy (E)**\n\nEnergy is the capacity or ability to do work. It exists in various forms:\n\n**Kinetic Energy (KE)**: Energy due to motion\n- Formula: KE = ½mv²\n- Depends on mass and velocity\n- Faster-moving objects have more kinetic energy\n- Example: A moving car has kinetic energy; a stationary car has zero kinetic energy\n\n**Potential Energy (PE)**: Energy due to position or state\n- Gravitational PE: PE = mgh (near Earth's surface)\n  - m = mass (kg)\n  - g = 10 m/s² (acceleration due to gravity)\n  - h = height above reference point (m)\n- Example: A book on a high shelf has more PE than one on a low shelf\n\n**Total Mechanical Energy**: E_total = KE + PE\n\n**Law of Conservation of Energy**:\n*In an isolated system, the total energy remains constant. Energy cannot be created or destroyed; it can only be transformed from one form to another.*\n\nExample: A falling ball\n- At the top: Maximum PE, minimum KE\n- In the middle: Some PE, some KE\n- At the bottom: Minimum PE, maximum KE\n- Total energy remains the same throughout!\n\n#### **Power (P)**\n\nPower is the rate at which work is done. It measures how quickly energy is transferred.\n\n**Formula**: P = W/t or P = E/t\n- W or E = work or energy (J)\n- t = time (s)\n- Unit: Watts (W) where 1 W = 1 J/s\n\n**Real Examples**:\n- A 100 W light bulb uses 100 Joules of energy every second\n- An athlete who does 1000 J of work in 5 seconds has power = 1000/5 = 200 W\n- A car with more horsepower (more watts) can accelerate faster\n\n#### **Efficiency**\n\nNot all input energy becomes useful output; some is wasted as heat, sound, etc.\n\n**Formula**: Efficiency = (Useful Output / Total Input) × 100%\n\nExample: A light bulb\n- 100 W input energy\n- 5 W becomes light (useful)\n- 95 W becomes heat (waste)\n- Efficiency = (5/100) × 100% = 5%",
+      "videoUrl": "https://www.youtube.com/watch?v=Cjz_r7R8sDI",
+      "formulas": [
+        "Work = Force × Distance × cos(angle)",
+        "Kinetic Energy = ½mv²",
+        "Potential Energy = mgh",
+        "Power = Work / Time",
+        "Efficiency = (Useful Output / Total Input) × 100%"
+      ],
+      "examples": [
+        "A 60 kg person climbs a 10 m staircase. PE gained = 60 × 10 × 10 = 6000 J",
+        "A person does 500 J of work in 5 seconds. Power = 500/5 = 100 W"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Waves and Oscillations",
+      "level": "Form 3",
+      "category": "Waves",
+      "description": "Explore wave properties, oscillations, and different types of waves.",
+      "notes": "**Oscillations**: Repetitive motion about an equilibrium position.\n\n**Waves**: Disturbance that transfers energy through space/medium.\n\n**Wave Properties**:\n- Amplitude: Maximum displacement from equilibrium\n- Wavelength (λ): Distance between consecutive crests or troughs\n- Frequency (f): Number of waves per second (Hz)\n- Period (T): Time for one complete oscillation\n- Velocity: v = fλ\n\n**Types of Waves**:\n- Transverse: Vibration perpendicular to direction of propagation (light, water waves)\n- Longitudinal: Vibration parallel to direction of propagation (sound waves)",
+      "videoUrl": "https://www.youtube.com/watch?v=Ly8-7XVKp7s",
+      "formulas": [
+        "Period T = 1/f",
+        "Velocity v = fλ",
+        "For SHM: x = A sin(ωt)",
+        "Energy of wave ∝ A² × f²"
+      ],
+      "examples": [
+        "A wave has frequency 5 Hz. Period = 1/5 = 0.2 seconds",
+        "Wave: frequency = 10 Hz, wavelength = 3 m. Velocity = 10 × 3 = 30 m/s"
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Light and Optics",
+      "level": "Form 3",
+      "category": "Optics",
+      "description": "Understand properties of light, reflection, refraction, and lenses.",
+      "notes": "**Nature of Light**: Light is an electromagnetic wave that behaves both as a wave and particle (photon).\n\n**Reflection**: Light bounces off a surface. Law: angle of incidence = angle of reflection\n\n**Refraction**: Light bends when passing between different media. Snell's Law: n₁sin(θ₁) = n₂sin(θ₂)\n\n**Refractive Index**: Speed of light in vacuum / Speed in medium\n\n**Lenses**:\n- Converging (convex): Brings parallel rays to focus\n- Diverging (concave): Spreads out rays\n\nLens equation: 1/f = 1/u + 1/v",
+      "videoUrl": "https://www.youtube.com/watch?v=kS1Pxz2hgS8",
+      "formulas": [
+        "Angle of incidence = Angle of reflection",
+        "n₁sin(θ₁) = n₂sin(θ₂) (Snell's Law)",
+        "Refractive index n = c/v",
+        "Lens formula: 1/f = 1/u + 1/v",
+        "Magnification m = v/u"
+      ],
+      "examples": [
+        "Light travels from air (n=1) to glass (n=1.5) at 30°. sin(θ₂) = (1/1.5)sin(30°) = 0.333, θ₂ ≈ 19.5°",
+        "Focal length f = 10 cm, object distance u = 20 cm. Image distance: 1/10 = 1/20 + 1/v → v = 20 cm"
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Electricity and Current",
+      "level": "Form 3",
+      "category": "Electricity",
+      "description": "Learn about electric charge, current, voltage, and resistance.",
+      "notes": "**Electric Charge**: Property of matter (measured in Coulombs).\n\n**Current**: Flow of charge. I = Q/t (Amperes)\n\n**Voltage (Potential Difference)**: Energy per unit charge. V = W/Q\n\n**Resistance**: Opposition to current flow. R = V/I (Ohm's Law)\n\n**Resistivity**: ρ = RA/L (material property)\n\n**Power in circuits**: P = VI = I²R = V²/R\n\n**Circuit Rules**:\n- Series: R_total = R₁ + R₂ + ..., Current same, Voltage divides\n- Parallel: 1/R_total = 1/R₁ + 1/R₂ + ..., Voltage same, Current divides",
+      "videoUrl": "https://www.youtube.com/watch?v=2LMhIiM7O8s",
+      "formulas": [
+        "Current I = Q/t",
+        "Voltage V = W/Q",
+        "Resistance R = V/I (Ohm's Law)",
+        "Power P = VI = I²R = V²/R",
+        "Resistivity ρ = RA/L",
+        "Energy E = VIt = Pt"
+      ],
+      "examples": [
+        "A 12V battery powers a 4Ω resistor. Current = 12/4 = 3 A",
+        "Current of 2A flows for 5 seconds. Charge = 2 × 5 = 10 C"
+      ]
+    },
+    {
+      "id": 7,
+      "title": "Magnetism and Electromagnetic Induction",
+      "level": "Form 4",
+      "category": "Electromagnetism",
+      "description": "Explore magnetic fields, forces on current-carrying conductors, and induction.",
+      "notes": "**Magnetic Field**: Region where magnetic force acts on moving charges.\n\n**Magnetic Force on Current**: F = BIL sin(θ), where B is magnetic flux density, I is current, L is length\n\n**Direction**: Use Fleming's Left-Hand Rule (Force, Battery, Field)\n\n**Electromagnetic Induction**: Change in magnetic flux induces EMF in a conductor.\n\n**Faraday's Law**: EMF = -N(dΦ/dt)\n\n**Lenz's Law**: Induced current opposes the change causing it.\n\n**Applications**: Electric generators, motors, transformers\n\n**Transformer Equation**: V₁/V₂ = N₁/N₂ = I₂/I₁",
+      "videoUrl": "https://www.youtube.com/watch?v=CZohUbROuqo",
+      "formulas": [
+        "Magnetic force F = BIL",
+        "Magnetic flux Φ = BA",
+        "EMF = -dΦ/dt",
+        "Transformer: V₁/V₂ = N₁/N₂",
+        "AC current i = i₀sin(ωt)"
+      ],
+      "examples": [
+        "Current 5A in 2m conductor in 0.5T field (perpendicular). Force = 0.5 × 5 × 2 = 5 N",
+        "Step-down transformer: 240V primary, 10 turns. Secondary has 2 turns. V₂ = 240 × (2/10) = 48V"
+      ]
+    },
+    {
+      "id": 8,
+      "title": "Modern Physics and Relativity",
+      "level": "Form 4",
+      "category": "Modern Physics",
+      "description": "Introduction to atomic physics, quantum mechanics, and relativity.",
+      "notes": "**Atomic Structure**: Nucleus (protons, neutrons) surrounded by electrons in shells.\n\n**Radioactivity**: Spontaneous emission of particles/energy.\n- Alpha (α): Helium nucleus\n- Beta (β): Electron or positron\n- Gamma (γ): Electromagnetic radiation\n\n**Half-life**: Time for half of radioactive material to decay.\n\n**Einstein's Theory**: E = mc² (mass-energy equivalence)\n\n**Photon Energy**: E = hf (h = Planck's constant, f = frequency)\n\n**Photoelectric Effect**: Light ejects electrons from metal surface when frequency exceeds threshold.\n\n**De Broglie Wavelength**: λ = h/p (h = 6.63 × 10⁻³⁴ J·s)",
+      "videoUrl": "https://www.youtube.com/watch?v=S-b0hZ5MNNc",
+      "formulas": [
+        "E = mc²",
+        "E = hf",
+        "Photoelectric: hf = Φ + KE_max",
+        "Half-life: N = N₀(½)^(t/T)",
+        "de Broglie: λ = h/p"
+      ],
+      "examples": [
+        "Cobalt-60 has half-life of 5.3 years. After 10.6 years, ¼ remains",
+        "Photon with frequency 5 × 10¹⁴ Hz: E = 6.63 × 10⁻³⁴ × 5 × 10¹⁴ = 3.315 × 10⁻¹⁹ J"
+      ]
+    },
+    {
+      "id": 9,
+      "title": "Thermodynamics and Heat Transfer",
+      "level": "Form 3",
+      "category": "Thermodynamics",
+      "description": "Study heat, temperature, thermodynamic laws, and heat transfer mechanisms.",
+      "notes": "**Temperature**: Measure of average kinetic energy of particles.\n\n**Heat**: Energy transferred due to temperature difference.\n\n**Specific Heat Capacity**: Energy needed to raise 1 kg by 1°C. Q = mcΔT\n\n**First Law of Thermodynamics**: ΔU = Q - W (internal energy change = heat input - work done)\n\n**Second Law**: Entropy of isolated system increases. Heat flows from hot to cold.\n\n**Heat Transfer**:\n- Conduction: Through direct contact\n- Convection: Through fluid movement\n- Radiation: Electromagnetic waves\n\n**Efficiency of Heat Engine**: η = (W_out/Q_in) × 100% = 1 - (T_c/T_h)",
+      "videoUrl": "https://www.youtube.com/watch?v=Dt2Uu-rKgPc",
+      "formulas": [
+        "Q = mcΔT",
+        "ΔU = Q - W",
+        "Heat conduction: Q = kAΔT/d",
+        "Stefan-Boltzmann: P = εσAT⁴",
+        "Efficiency η = 1 - T_c/T_h"
+      ],
+      "examples": [
+        "Heat 2 kg of water by 10°C (c = 4200 J/kg°C). Q = 2 × 4200 × 10 = 84,000 J",
+        "Steam engine: T_h = 600K, T_c = 300K. Max efficiency = 1 - 300/600 = 50%"
+      ]
+    },
+    {
+      "id": 10,
+      "title": "Gravitation",
+      "level": "Form 2",
+      "category": "Forces",
+      "description": "Understand gravitational forces, orbits, and planetary motion.",
+      "notes": "**Newton's Law of Universal Gravitation**: Every mass attracts every other mass with force proportional to their masses and inversely proportional to distance squared.\n\nF = G(m₁m₂)/r² (G = 6.67 × 10⁻¹¹ N·m²/kg²)\n\n**Gravitational Field Strength**: g = GM/r² (acceleration due to gravity)\n\n**Weight vs Mass**: Weight = mg (varies with location), Mass constant\n\n**Kepler's Laws**:\n1. Planets orbit in ellipses with sun at focus\n2. Equal areas in equal times\n3. T² ∝ r³\n\n**Orbital Velocity**: v = √(GM/r)\n\n**Escape Velocity**: v_e = √(2GM/r)",
+      "videoUrl": "https://www.youtube.com/watch?v=jTYkdtX8x0w",
+      "formulas": [
+        "F = G(m₁m₂)/r²",
+        "g = GM/r²",
+        "Weight W = mg",
+        "Orbital velocity v = √(GM/r)",
+        "Escape velocity v_e = √(2GM/r)",
+        "Kepler: T² = (4π²/GM)r³"
+      ],
+      "examples": [
+        "Gravitational force between two 1000 kg masses 100m apart: F = 6.67×10⁻¹¹ × (1000×1000)/100² = 6.67×10⁻⁵ N",
+        "Earth's surface: g = 6.67×10⁻¹¹ × 5.97×10²⁴/6.37×10⁶² ≈ 9.8 m/s²"
+      ]
+    }
+  ]
+}
